@@ -1,6 +1,6 @@
 import puppeteer from 'puppeteer';
-import { serve } from '/Users/bhavyagoswmi/Downloads/coding/documentary-studio/projects/herons-machines/scripts/serve.mjs';
-const cwd='/Users/bhavyagoswmi/Downloads/coding/documentary-studio/projects/herons-machines';
+import { serve } from '/Users/bhavyagoswmi/Desktop/github/video/documentary-studio/projects/herons-machines/scripts/serve.mjs';
+const cwd='/Users/bhavyagoswmi/Desktop/github/video/documentary-studio/projects/herons-machines';
 const { srv, port } = await serve(cwd);
 const b = await puppeteer.launch({ headless: true });
 const p = await b.newPage();
