@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Rendered media and takes
+projects/*/out/
+audio-takes/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+.env
+.DS_Store
+*.log

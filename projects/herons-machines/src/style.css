@@ -1,0 +1,114 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+canvas#c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+
+#ui { position: absolute; inset: 0; pointer-events: none; font-family: "Didot", "Bodoni 72", Georgia, serif; }
+#ui::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 600px;
+  background: linear-gradient(180deg, rgba(20, 13, 6, 0.38), rgba(20, 13, 6, 0));
+}
+#ui::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 500px;
+  background: linear-gradient(0deg, rgba(8, 5, 3, 0.52), rgba(8, 5, 3, 0.18) 42%, rgba(8, 5, 3, 0));
+}
+.panel { position: absolute; opacity: 0; visibility: hidden; will-change: opacity, transform; }
+#flash {
+  position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, #ffd2a0, #e8641f 45%, rgba(232,100,31,0) 78%);
+  opacity: 0; mix-blend-mode: screen;
+}
+#recon {
+  right: 60px; top: 92px; color: #c2a276; font-size: 12px; letter-spacing: .34em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 600;
+  text-transform: uppercase;
+}
+#recon::before {
+  content: ""; display: inline-block; width: 38px; height: 1px; margin-right: 14px;
+  vertical-align: middle; background: rgba(194,162,118,.65);
+}
+
+/* chapter cards */
+#chapter {
+  left: 0; right: 0; top: 268px; text-align: center;
+  color: #f4e9d4; font-size: 31px; letter-spacing: .40em; text-indent: .40em;
+  text-shadow: 0 2px 26px rgba(0,0,0,.75);
+}
+#subhead {
+  left: 100px; right: 100px; top: 338px; text-align: center;
+  color: #d8c49c; font-size: 17px; letter-spacing: .38em; text-indent: .38em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 500;
+  text-shadow: 0 2px 16px rgba(0,0,0,.7);
+}
+#subhead::before {
+  content: ""; display: block; width: 110px; height: 1px; margin: 0 auto 18px;
+  background: linear-gradient(90deg, transparent, rgba(244,233,212,.7), transparent);
+}
+
+/* factual captions */
+#fact {
+  left: 86px; right: 86px; bottom: 356px; text-align: center;
+  color: #d8c7a4; font-size: 19px; line-height: 1.6; letter-spacing: .17em; text-indent: .17em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 500;
+  text-transform: uppercase; text-shadow: 0 2px 16px rgba(0,0,0,.85);
+}
+
+/* narration subtitles */
+#caption {
+  left: 78px; right: 78px; bottom: 212px; text-align: center;
+  color: #f6eedf; font-size: 27px; line-height: 1.44; letter-spacing: .012em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 400;
+  text-wrap: balance;
+  text-shadow: 0 1px 3px rgba(0,0,0,.95), 0 2px 18px rgba(0,0,0,.85), 0 0 42px rgba(0,0,0,.55);
+}
+
+/* title card */
+#titlecard { left: 0; right: 0; top: 356px; text-align: center; }
+#titlecard::before {
+  content: ""; position: absolute; left: 50%; top: 170px; width: 980px; height: 620px;
+  transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(5,5,5,.78), rgba(5,5,5,.42) 55%, rgba(5,5,5,0));
+}
+#titlecard .t1 {
+  position: relative;
+  color: #f6ecd8; font-size: 54px; letter-spacing: .10em; text-indent: .10em; line-height: 1.34;
+  text-shadow: 0 4px 44px rgba(0,0,0,.7);
+}
+#titlecard .rule { position: relative; width: 150px; height: 1px; margin: 34px auto;
+  background: linear-gradient(90deg, transparent, rgba(246,236,216,.8), transparent); }
+#titlecard .t2 { position: relative; color: #d9c49a; font-size: 18px; letter-spacing: .36em; text-indent: .36em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; line-height: 1.7; }
+
+/* credits */
+#credits {
+  left: 96px; right: 96px; top: 470px; text-align: center;
+  padding: 70px 50px 90px;
+  background: radial-gradient(closest-side, rgba(3,3,3,.95), rgba(3,3,3,.84) 55%, rgba(3,3,3,0));
+  text-shadow: 0 1px 6px rgba(0,0,0,.85);
+}
+#credits .cr-title { color: #f2e7d2; font-size: 16px; letter-spacing: .5em; text-indent: .5em;
+  font-family: "Avenir Next", sans-serif; }
+#credits .cr-row { color: #cbbda4; font-size: 15.5px; line-height: 1.9; margin-top: 14px;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 400; letter-spacing: .028em; }
+#credits .cr-row.small { color: #968870; font-size: 12.5px; letter-spacing: .16em; line-height: 2.0; }
+#credits .cr-gap { height: 24px; }
+
+/* CSS2D mechanism labels */
+.mlab {
+  pointer-events: none;
+  color: #f0d3a0;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+  font-weight: 600; font-size: 14px; letter-spacing: .26em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow: 0 1px 6px rgba(0,0,0,.9);
+}
+.mlab span {
+  position: relative; display: inline-block; padding-left: 26px;
+}
+.mlab span::before {
+  content: ""; position: absolute; left: 0; top: 50%; width: 18px; height: 1px;
+  background: rgba(240,211,160,.8);
+}
+.mlab span::after {
+  content: ""; position: absolute; left: -3px; top: calc(50% - 2px); width: 4px; height: 4px;
+  border-radius: 50%; background: rgba(240,211,160,.9);
+}

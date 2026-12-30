@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Library of Alexandria</title>
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "/node_modules/three/build/three.module.js",
+    "three/addons/": "/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui">
+  <div id="dip"></div>
+  <div id="grain-overlay"></div>
+  <div id="chapter" class="panel"></div>
+  <div id="subhead" class="panel"></div>
+  <div id="map" class="panel"></div>
+  <div id="labels" class="panel"></div>
+  <div id="fact" class="panel"></div>
+  <div id="caption" class="panel"></div>
+  <div id="titlecard" class="panel"></div>
+  <div id="timeline" class="panel"></div>
+  <div id="credits" class="panel"></div>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

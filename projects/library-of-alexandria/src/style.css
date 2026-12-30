@@ -1,0 +1,112 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+canvas#c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+
+#ui { position: absolute; inset: 0; pointer-events: none; font-family: "Didot", "Bodoni 72", Georgia, serif; }
+#ui::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 560px;
+  background: linear-gradient(180deg, rgba(26, 17, 8, 0.34), rgba(26, 17, 8, 0));
+}
+#ui::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 420px;
+  background: linear-gradient(0deg, rgba(12, 8, 4, 0.30), rgba(12, 8, 4, 0));
+}
+.panel { position: absolute; opacity: 0; visibility: hidden; will-change: opacity, transform; }
+#grain-overlay { position: absolute; inset: 0; opacity: .0; }
+#dip { position: absolute; inset: 0; background: #000; opacity: 0; }
+
+/* chapter cards */
+#chapter {
+  left: 0; right: 0; top: 300px; text-align: center;
+  color: #f4e9d4; font-size: 34px; letter-spacing: .38em; text-indent: .38em;
+  text-shadow: 0 2px 24px rgba(0,0,0,.65);
+}
+#subhead {
+  left: 0; right: 0; top: 372px; text-align: center;
+  color: #d8c49c; font-size: 20px; letter-spacing: .5em; text-indent: .5em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 500;
+}
+#subhead::before {
+  content: ""; display: block; width: 120px; height: 1px; margin: 0 auto 22px;
+  background: linear-gradient(90deg, transparent, rgba(244,233,212,.75), transparent);
+}
+
+/* map */
+#map {
+  left: 70px; right: 70px; top: 960px; padding: 30px 26px 22px;
+  background: rgba(12, 9, 6, 0.46);
+  border: 1px solid rgba(232, 201, 143, 0.22);
+}
+.map-head {
+  text-align: center; color: #f0e2c4; font-size: 21px; letter-spacing: 0.5em; text-indent: 0.5em;
+}
+.map-cap {
+  text-align: center; color: #c4b190; font-size: 13px; letter-spacing: 0.26em; text-indent: 0.26em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; margin-top: 8px;
+}
+#map svg { display: block; width: 100%; height: auto; margin-top: 6px; }
+.clab {
+  fill: #dcc9a4; font-size: 15px; letter-spacing: 0.14em; opacity: 0.82;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 500;
+}
+.clab.strong { fill: #f8ead0; font-size: 17px; letter-spacing: 0.2em; opacity: 1; font-weight: 600; }
+
+/* scene labels */
+#labels { left: 96px; right: 96px; top: 1420px; opacity: 1; visibility: visible; }
+.lbl { position: absolute; color: #f2e6cf; opacity: 0; transform: translateY(10px); }
+.lbl .k { font-size: 44px; letter-spacing: .26em; text-indent: .26em; }
+.lbl .v { font-size: 19px; letter-spacing: .3em; color: #cdb994; margin-top: 10px;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; text-transform: uppercase; }
+.lbl::before { content: ""; position: absolute; left: -34px; top: 8px; width: 2px; height: 62px;
+  background: rgba(242,230,207,.55); }
+
+/* narration subtitles */
+#caption {
+  left: 80px; right: 80px; bottom: 215px; text-align: center;
+  color: #f4ead7; font-size: 27px; line-height: 1.42; letter-spacing: .015em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 400;
+  text-shadow: 0 1px 4px rgba(0,0,0,.85), 0 2px 20px rgba(0,0,0,.75);
+}
+
+/* factual captions */
+#fact {
+  left: 90px; right: 90px; bottom: 352px; text-align: center;
+  color: #d8c7a4; font-size: 20px; line-height: 1.6; letter-spacing: .16em; text-indent: .16em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 500;
+  text-transform: uppercase; text-shadow: 0 2px 16px rgba(0,0,0,.75);
+}
+
+/* title card */
+#titlecard { left: 0; right: 0; top: 340px; text-align: center; }
+#titlecard::before {
+  content: ""; position: absolute; left: 50%; top: 150px; width: 940px; height: 560px;
+  transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(6,5,4,.72), rgba(6,5,4,.38) 55%, rgba(6,5,4,0));
+}
+#titlecard .t1 {
+  color: #f6ecd8; font-size: 64px; letter-spacing: .14em; text-indent: .14em; line-height: 1.25;
+  text-shadow: 0 4px 40px rgba(0,0,0,.6);
+}
+#titlecard .rule { width: 150px; height: 1px; margin: 34px auto;
+  background: linear-gradient(90deg, transparent, rgba(246,236,216,.8), transparent); }
+#titlecard .t2 { color: #d9c49a; font-size: 20px; letter-spacing: .44em; text-indent: .44em;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; }
+
+/* timeline */
+#timeline {
+  left: 92px; right: 92px; top: 1250px; padding: 26px 18px 30px;
+  background: linear-gradient(180deg, rgba(10,7,4,0), rgba(10,7,4,.52) 22%, rgba(10,7,4,.52) 78%, rgba(10,7,4,0));
+}
+.trow { position: absolute; left: 0; right: 0; display: flex; gap: 26px; align-items: baseline; opacity: 0; }
+.trow .yr { font-size: 30px; color: #e8c98f; letter-spacing: .12em; min-width: 150px; }
+.trow .ev { font-size: 21px; color: #e4d6bd; font-family: "Avenir Next", sans-serif; letter-spacing: .06em; }
+.trow::after { content: ""; position: absolute; left: 0; right: 0; height: 1px; bottom: -14px;
+  background: linear-gradient(90deg, rgba(232,201,143,.5), transparent 72%); }
+
+/* credits */
+#credits { left: 60px; right: 60px; top: 500px; text-align: center; }
+#credits .cr-title { color: #f2e7d2; font-size: 17px; letter-spacing: .52em; text-indent: .52em;
+  font-family: "Avenir Next", sans-serif; }
+#credits .cr-row { color: #bfb097; font-size: 18px; line-height: 1.95; margin-top: 14px;
+  font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-weight: 400; letter-spacing: .035em; }
+#credits .cr-gap { height: 26px; }

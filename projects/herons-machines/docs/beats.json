@@ -1,0 +1,1672 @@
+[
+  {
+    "t": 0,
+    "dur": 1.5,
+    "scene": "temple",
+    "shot": "temple-fire-ignite",
+    "verb": "push",
+    "from": [
+      2.8,
+      1.4,
+      4.5
+    ],
+    "to": [
+      2.2,
+      1.3,
+      2.7
+    ],
+    "look": [
+      0.2,
+      1.6,
+      -7.4
+    ],
+    "fov": 34,
+    "focus": 11,
+    "ap": 0.3,
+    "action": "flint sparks; altar fire catches",
+    "trans": "cut",
+    "vo": "Fire is lit.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "spark",
+      "fire-catch"
+    ]
+  },
+  {
+    "t": 1.5,
+    "dur": 1.5,
+    "scene": "temple",
+    "shot": "temple-doors-crack",
+    "verb": "push",
+    "from": [
+      0.35,
+      1.5,
+      1.7
+    ],
+    "to": [
+      0.3,
+      1.55,
+      1
+    ],
+    "look": [
+      0,
+      2.2,
+      -7.4
+    ],
+    "fov": 33,
+    "focus": 8,
+    "ap": 0.38,
+    "action": "doors crack open; light seam widens",
+    "trans": "cut",
+    "vo": "The temple doors open.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "stone-groan",
+      "rope-creak"
+    ]
+  },
+  {
+    "t": 3,
+    "dur": 1.3,
+    "scene": "temple",
+    "shot": "temple-doors-open",
+    "verb": "pull-back",
+    "from": [
+      0,
+      2.05,
+      4.9
+    ],
+    "to": [
+      0,
+      1.95,
+      4.6
+    ],
+    "look": [
+      0,
+      2.35,
+      -6.9
+    ],
+    "fov": 34,
+    "focus": 14,
+    "ap": 0.24,
+    "action": "doors swing wide; firelight floods the steps",
+    "trans": "cut",
+    "vo": "No hands. Just heat.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "whoosh-low"
+    ]
+  },
+  {
+    "t": 4.3,
+    "dur": 1.9,
+    "scene": "temple",
+    "shot": "temple-wide-dusk",
+    "verb": "crane",
+    "from": [
+      12,
+      7,
+      18
+    ],
+    "to": [
+      9,
+      6.2,
+      14
+    ],
+    "look": [
+      0,
+      4,
+      -6
+    ],
+    "fov": 40,
+    "focus": 24,
+    "ap": 0.2,
+    "action": "fire glow rakes the facade; dust drifts",
+    "trans": "cut",
+    "vo": "Two thousand years ago,",
+    "type": "ALEXANDRIA · ROMAN EGYPT",
+    "fact": null,
+    "sfx": [
+      "wind"
+    ]
+  },
+  {
+    "t": 6.2,
+    "dur": 1.8,
+    "scene": "temple",
+    "shot": "pivot-macro",
+    "verb": "track",
+    "from": [
+      2.9,
+      2.55,
+      -4.3
+    ],
+    "to": [
+      2.55,
+      2.35,
+      -4.9
+    ],
+    "look": [
+      1.3,
+      2.55,
+      -8.44
+    ],
+    "fov": 46,
+    "focus": 4.1,
+    "ap": 0.4,
+    "action": "rope winds around the bronze pivot",
+    "trans": "cut",
+    "vo": "an engineer",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "metal-tick"
+    ]
+  },
+  {
+    "t": 8,
+    "dur": 1.7,
+    "scene": "workshop",
+    "shot": "papyrus-unroll",
+    "verb": "push",
+    "from": [
+      2.05,
+      2.05,
+      0.75
+    ],
+    "to": [
+      1.7,
+      1.8,
+      0.2
+    ],
+    "look": [
+      1.3,
+      1.02,
+      -0.8
+    ],
+    "fov": 44,
+    "focus": 1.7,
+    "ap": 0.45,
+    "action": "papyrus unrolls under a lamp; edge curls",
+    "trans": "cut",
+    "vo": "wrote down how to stage a miracle.",
+    "type": "HERON · PNEUMATICS",
+    "fact": null,
+    "sfx": [
+      "paper-curl",
+      "lamp-flicker"
+    ]
+  },
+  {
+    "t": 9.7,
+    "dur": 2,
+    "scene": "city",
+    "shot": "city-aerial",
+    "verb": "crane",
+    "from": [
+      10,
+      19,
+      36
+    ],
+    "to": [
+      16,
+      23,
+      24
+    ],
+    "look": [
+      33,
+      16,
+      -20
+    ],
+    "fov": 48,
+    "focus": 46,
+    "ap": 0.22,
+    "action": "haze drifts over rooftops; harbour glitters",
+    "trans": "cut",
+    "vo": "His name was Heron.",
+    "type": "HERON OF ALEXANDRIA",
+    "fact": null,
+    "sfx": [
+      "gulls",
+      "wind"
+    ]
+  },
+  {
+    "t": 11.7,
+    "dur": 2.1,
+    "scene": "workshop",
+    "shot": "workshop-shelves",
+    "verb": "orbit",
+    "from": [
+      -1.1,
+      2.05,
+      1.1
+    ],
+    "to": [
+      -1.45,
+      1.9,
+      0.75
+    ],
+    "look": [
+      -3.65,
+      1.45,
+      -1.2
+    ],
+    "fov": 44,
+    "focus": 3.3,
+    "ap": 0.4,
+    "action": "lamp flame gutters; dust crosses the scroll shelves",
+    "trans": "cut",
+    "vo": "Even his century is uncertain.",
+    "type": null,
+    "fact": "HIS DATES ARE DISPUTED · c. 150 BC – AD 250",
+    "sfx": [
+      "lamp-flicker"
+    ]
+  },
+  {
+    "t": 13.8,
+    "dur": 2.2,
+    "scene": "workshop",
+    "shot": "papyrus-diagram",
+    "verb": "push",
+    "from": [
+      2.25,
+      2.25,
+      0.85
+    ],
+    "to": [
+      1.85,
+      1.7,
+      0.35
+    ],
+    "look": [
+      1.35,
+      1,
+      -0.5
+    ],
+    "fov": 42,
+    "focus": 0.8,
+    "ap": 0.9,
+    "action": "ink diagram of vessels and pipes sharpens",
+    "trans": "cut",
+    "vo": "His treatise describes a machine beneath the altar.",
+    "type": "PNEUMATICS · A TREATISE ON AIR AND WATER",
+    "fact": null,
+    "sfx": [
+      "paper-rustle"
+    ]
+  },
+  {
+    "t": 16,
+    "dur": 1.8,
+    "scene": "mech",
+    "shot": "mech-wide",
+    "verb": "crane",
+    "from": [
+      4.8,
+      3,
+      5.8
+    ],
+    "to": [
+      4.3,
+      2.8,
+      5.2
+    ],
+    "look": [
+      0,
+      1.45,
+      0.05
+    ],
+    "fov": 38,
+    "focus": 6.4,
+    "ap": 0.28,
+    "action": "ghost grid draws in; cutaway rig settles",
+    "trans": "cut",
+    "vo": null,
+    "type": "CUTAWAY · INTERPRETIVE RECONSTRUCTION",
+    "fact": null,
+    "sfx": [
+      "low-boom"
+    ]
+  },
+  {
+    "t": 17.8,
+    "dur": 1.6,
+    "scene": "mech",
+    "shot": "mech-altar",
+    "verb": "push",
+    "from": [
+      2.6,
+      2.5,
+      3.1
+    ],
+    "to": [
+      2.2,
+      2.25,
+      2.6
+    ],
+    "look": [
+      -0.6,
+      1.45,
+      0.05
+    ],
+    "fov": 32,
+    "focus": 3,
+    "ap": 0.45,
+    "action": "altar fire blooms; embers rise",
+    "trans": "cut",
+    "vo": "Sealed air and water sit below the fire.",
+    "type": "I · THE ALTAR",
+    "fact": null,
+    "sfx": [
+      "fire-crackle"
+    ]
+  },
+  {
+    "t": 19.4,
+    "dur": 1.5,
+    "scene": "mech",
+    "shot": "ember-macro",
+    "verb": "macro",
+    "from": [
+      0.45,
+      2.35,
+      2.6
+    ],
+    "to": [
+      0.1,
+      2.15,
+      1.95
+    ],
+    "look": [
+      -1.1,
+      1.32,
+      -0.1
+    ],
+    "fov": 38,
+    "focus": 1.7,
+    "ap": 0.5,
+    "action": "flame surges; heat shimmer bends the grid",
+    "trans": "cut",
+    "vo": "Flame heats the air.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "fire-surge"
+    ]
+  },
+  {
+    "t": 20.9,
+    "dur": 1.7,
+    "scene": "mech",
+    "shot": "mech-pressure",
+    "verb": "track",
+    "from": [
+      2.2,
+      2.2,
+      3.1
+    ],
+    "to": [
+      1.9,
+      2,
+      2.6
+    ],
+    "look": [
+      0.05,
+      1.55,
+      0
+    ],
+    "fov": 34,
+    "focus": 3,
+    "ap": 0.4,
+    "action": "air glow pushes the water level down",
+    "trans": "cut",
+    "vo": "It expands, pushing water through a hidden pipe.",
+    "type": "II · PRESSURE",
+    "fact": null,
+    "sfx": [
+      "air-rush"
+    ]
+  },
+  {
+    "t": 22.6,
+    "dur": 1.5,
+    "scene": "mech",
+    "shot": "pipe-macro",
+    "verb": "macro",
+    "from": [
+      1.7,
+      2.5,
+      2.6
+    ],
+    "to": [
+      1.5,
+      2.35,
+      2.2
+    ],
+    "look": [
+      0.72,
+      2.05,
+      0.25
+    ],
+    "fov": 30,
+    "focus": 2,
+    "ap": 0.5,
+    "action": "water slug races along the bronze pipe",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "WATER",
+    "sfx": [
+      "water-flow"
+    ]
+  },
+  {
+    "t": 24.1,
+    "dur": 1.6,
+    "scene": "mech",
+    "shot": "mech-bucket",
+    "verb": "push",
+    "from": [
+      2.5,
+      2.1,
+      3.2
+    ],
+    "to": [
+      2.2,
+      1.95,
+      2.8
+    ],
+    "look": [
+      0.95,
+      1.75,
+      0.4
+    ],
+    "fov": 32,
+    "focus": 2.6,
+    "ap": 0.45,
+    "action": "water pours into the hanging bucket; it dips",
+    "trans": "cut",
+    "vo": "The water fills a hanging bucket,",
+    "type": "III · THE BUCKET",
+    "fact": null,
+    "sfx": [
+      "water-pour"
+    ]
+  },
+  {
+    "t": 25.7,
+    "dur": 1.6,
+    "scene": "mech",
+    "shot": "mech-ropes",
+    "verb": "track",
+    "from": [
+      2.6,
+      2.8,
+      3.1
+    ],
+    "to": [
+      2.3,
+      2.6,
+      2.7
+    ],
+    "look": [
+      0.55,
+      2.3,
+      0.6
+    ],
+    "fov": 32,
+    "focus": 2.8,
+    "ap": 0.45,
+    "action": "ropes snap taut; pulley ticks",
+    "trans": "cut",
+    "vo": "which pulls ropes around the door pivots.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "rope-creak",
+      "pulley-tick"
+    ]
+  },
+  {
+    "t": 27.3,
+    "dur": 1.6,
+    "scene": "mech",
+    "shot": "mech-pivot",
+    "verb": "orbit",
+    "from": [
+      2,
+      1.8,
+      2.9
+    ],
+    "to": [
+      2.6,
+      1.8,
+      2.9
+    ],
+    "look": [
+      0.82,
+      1.45,
+      0.92
+    ],
+    "fov": 32,
+    "focus": 2.8,
+    "ap": 0.45,
+    "action": "bronze pivot turns; door edge swings",
+    "trans": "cut",
+    "vo": "The doors open.",
+    "type": "IV · THE PIVOT",
+    "fact": null,
+    "sfx": [
+      "hinge-groan"
+    ]
+  },
+  {
+    "t": 28.9,
+    "dur": 1.5,
+    "scene": "temple",
+    "shot": "temple-interior-light",
+    "verb": "push",
+    "from": [
+      2.3,
+      1.75,
+      3.4
+    ],
+    "to": [
+      2.1,
+      1.65,
+      3
+    ],
+    "look": [
+      0.2,
+      1.7,
+      -6.4
+    ],
+    "fov": 34,
+    "focus": 7,
+    "ap": 0.4,
+    "action": "firelight floods the interior; dust ignites",
+    "trans": "cut",
+    "vo": "When the fire dies,",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "fire-dim"
+    ]
+  },
+  {
+    "t": 30.4,
+    "dur": 1.6,
+    "scene": "temple",
+    "shot": "temple-ember-close",
+    "verb": "push",
+    "from": [
+      2.45,
+      2.95,
+      0.15
+    ],
+    "to": [
+      2.1,
+      2.6,
+      -0.7
+    ],
+    "look": [
+      0,
+      2.28,
+      -3.9
+    ],
+    "fov": 34,
+    "focus": 4.3,
+    "ap": 0.5,
+    "action": "embers sink; smoke thins; doors settle shut",
+    "trans": "cut",
+    "vo": "they close.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "embers",
+      "door-close"
+    ]
+  },
+  {
+    "t": 32,
+    "dur": 2,
+    "scene": "temple",
+    "shot": "temple-cavity",
+    "verb": "pull-back",
+    "from": [
+      1.85,
+      -0.95,
+      -4.95
+    ],
+    "to": [
+      1.35,
+      -1.15,
+      -5.9
+    ],
+    "look": [
+      -0.3,
+      -1.45,
+      -7.7
+    ],
+    "fov": 54,
+    "focus": 2.8,
+    "ap": 0.5,
+    "action": "empty stone cavity; a shaft of light; dust",
+    "trans": "cut",
+    "vo": "No machine survives.",
+    "type": null,
+    "fact": "NO EXAMPLE OF THIS MACHINE SURVIVES",
+    "sfx": [
+      "hollow-wind"
+    ]
+  },
+  {
+    "t": 34,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "text-blank",
+    "verb": "macro",
+    "from": [
+      2.05,
+      2,
+      0.7
+    ],
+    "to": [
+      1.7,
+      1.78,
+      0.15
+    ],
+    "look": [
+      1.32,
+      1.02,
+      -0.75
+    ],
+    "fov": 42,
+    "focus": 1.7,
+    "ap": 0.45,
+    "action": "blank papyrus; lamp flame; fibre shadows",
+    "trans": "cut",
+    "vo": "We have only the text,",
+    "type": null,
+    "fact": "TRANSLATED BY BENNET WOODCROFT · 1851",
+    "sfx": [
+      "paper-rustle"
+    ]
+  },
+  {
+    "t": 35.8,
+    "dur": 2,
+    "scene": "workshop",
+    "shot": "bench-reconstruction",
+    "verb": "orbit",
+    "from": [
+      1.85,
+      1.8,
+      0.85
+    ],
+    "to": [
+      2.1,
+      1.6,
+      0.4
+    ],
+    "look": [
+      2.55,
+      1.18,
+      -0.78
+    ],
+    "fov": 36,
+    "focus": 1.7,
+    "ap": 0.5,
+    "action": "brass reconstruction parts on the bench; oil sheen",
+    "trans": "cut",
+    "vo": "and reconstructions.",
+    "type": "MODERN RECONSTRUCTION",
+    "fact": null,
+    "sfx": [
+      "metal-clink"
+    ]
+  },
+  {
+    "t": 37.8,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "workshop-wide",
+    "verb": "crane",
+    "from": [
+      3.35,
+      2.6,
+      4.8
+    ],
+    "to": [
+      2.9,
+      2.35,
+      4.15
+    ],
+    "look": [
+      -1.2,
+      1.1,
+      0.9
+    ],
+    "fov": 44,
+    "focus": 5.5,
+    "ap": 0.32,
+    "action": "workshop reveals coin shrine and theatre at opposite ends",
+    "trans": "cut",
+    "vo": "Heron also described a coin machine",
+    "type": "OTHER WONDERS",
+    "fact": null,
+    "sfx": [
+      "room-tone"
+    ]
+  },
+  {
+    "t": 39.6,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "coin-establish",
+    "verb": "push",
+    "from": [
+      -0.1,
+      1.85,
+      2.75
+    ],
+    "to": [
+      -0.45,
+      1.7,
+      2.35
+    ],
+    "look": [
+      -2,
+      1.22,
+      0.8
+    ],
+    "fov": 38,
+    "focus": 2.5,
+    "ap": 0.5,
+    "action": "bronze shrine box glints; lamp reflection crawls",
+    "trans": "cut",
+    "vo": "that poured holy water.",
+    "type": "COIN-OPERATED HOLY-WATER DISPENSER",
+    "fact": null,
+    "sfx": [
+      "metal-sheen"
+    ]
+  },
+  {
+    "t": 41.4,
+    "dur": 1.4,
+    "scene": "workshop",
+    "shot": "coin-slot",
+    "verb": "macro",
+    "from": [
+      -0.95,
+      2.15,
+      2.55
+    ],
+    "to": [
+      -1.18,
+      2.32,
+      2.1
+    ],
+    "look": [
+      -1.97,
+      1.6,
+      0.9
+    ],
+    "fov": 40,
+    "focus": 1.3,
+    "ap": 0.6,
+    "action": "coin drops through the slot; edge catches light",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "COIN",
+    "sfx": [
+      "coin-clink"
+    ]
+  },
+  {
+    "t": 42.8,
+    "dur": 1.5,
+    "scene": "workshop",
+    "shot": "coin-lever",
+    "verb": "macro",
+    "from": [
+      -0.8,
+      2,
+      2.95
+    ],
+    "to": [
+      -0.96,
+      1.76,
+      2.58
+    ],
+    "look": [
+      -2,
+      1.15,
+      0.9
+    ],
+    "fov": 50,
+    "focus": 1.65,
+    "ap": 0.55,
+    "action": "pan tips; lever lifts the valve",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "LEVER → VALVE",
+    "sfx": [
+      "valve-clack"
+    ]
+  },
+  {
+    "t": 44.3,
+    "dur": 1.5,
+    "scene": "workshop",
+    "shot": "coin-spout",
+    "verb": "macro",
+    "from": [
+      -0.95,
+      1.28,
+      2.5
+    ],
+    "to": [
+      -1.08,
+      1.2,
+      2.4
+    ],
+    "look": [
+      -1.94,
+      0.72,
+      1.1
+    ],
+    "fov": 31,
+    "focus": 1.5,
+    "ap": 0.55,
+    "action": "water streams from the spout into the basin",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "water-pour"
+    ]
+  },
+  {
+    "t": 45.8,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "theatre-establish",
+    "verb": "orbit",
+    "from": [
+      -1.5,
+      1.8,
+      0.55
+    ],
+    "to": [
+      -1.3,
+      1.7,
+      0.95
+    ],
+    "look": [
+      -1.68,
+      1.3,
+      3.45
+    ],
+    "fov": 46,
+    "focus": 3.4,
+    "ap": 0.4,
+    "action": "miniature stage on wheels; painted backdrop; dust",
+    "trans": "cut",
+    "vo": "And a theatre that moved itself,",
+    "type": "THE AUTOMATON THEATRE",
+    "fact": null,
+    "sfx": [
+      "wood-creak"
+    ],
+    "title": "",
+    "sub": ""
+  },
+  {
+    "t": 47.6,
+    "dur": 1.7,
+    "scene": "workshop",
+    "shot": "theatre-mechanism",
+    "verb": "push",
+    "from": [
+      -1.2,
+      1.5,
+      1.25
+    ],
+    "to": [
+      -1.5,
+      1.5,
+      1.45
+    ],
+    "look": [
+      -1.68,
+      1.25,
+      3.42
+    ],
+    "fov": 40,
+    "focus": 1.6,
+    "ap": 0.6,
+    "action": "millet drains; counterweight lowers; winch turns",
+    "trans": "cut",
+    "vo": "staging the myth of Dionysus.",
+    "type": null,
+    "fact": "A FALLING WEIGHT TURNS THE WHEELS",
+    "sfx": [
+      "millet-hiss",
+      "winch"
+    ],
+    "title": "",
+    "sub": ""
+  },
+  {
+    "t": 49.3,
+    "dur": 1.5,
+    "scene": "workshop",
+    "shot": "theatre-puppets",
+    "verb": "cut-in",
+    "from": [
+      -1.3,
+      1.52,
+      0.85
+    ],
+    "to": [
+      -1.5,
+      1.42,
+      1.35
+    ],
+    "look": [
+      -1.68,
+      1.24,
+      3.42
+    ],
+    "fov": 44,
+    "focus": 1.7,
+    "ap": 0.7,
+    "action": "puppet arms rise on their cords",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "tiny-creak"
+    ],
+    "title": "",
+    "sub": ""
+  },
+  {
+    "t": 50.8,
+    "dur": 1.6,
+    "scene": "workshop",
+    "shot": "theatre-thunder",
+    "verb": "macro",
+    "from": [
+      -1.5,
+      0.62,
+      2.6
+    ],
+    "to": [
+      -1.58,
+      0.55,
+      2.3
+    ],
+    "look": [
+      -1.7,
+      0.44,
+      3.3
+    ],
+    "fov": 34,
+    "focus": 1.4,
+    "ap": 0.5,
+    "action": "metal balls drop onto the hidden drum",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "THUNDER · METAL BALLS ON A DRUM",
+    "sfx": [
+      "thunder-roll"
+    ],
+    "title": "",
+    "sub": ""
+  },
+  {
+    "t": 52.4,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "theatre-moving",
+    "verb": "track",
+    "from": [
+      -0.5,
+      2.2,
+      0.15
+    ],
+    "to": [
+      -0.75,
+      2,
+      0.4
+    ],
+    "look": [
+      -1.75,
+      1.3,
+      3.65
+    ],
+    "fov": 48,
+    "focus": 4.2,
+    "ap": 0.4,
+    "action": "the theatre rolls across the floor; wheels turn",
+    "trans": "cut",
+    "vo": "Not tools for saving labor.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "wheel-roll"
+    ],
+    "title": "",
+    "sub": ""
+  },
+  {
+    "t": 54.2,
+    "dur": 1.8,
+    "scene": "workshop",
+    "shot": "aeolipile",
+    "verb": "orbit",
+    "from": [
+      0.9,
+      2.6,
+      4.4
+    ],
+    "to": [
+      1.2,
+      2.35,
+      3.7
+    ],
+    "look": [
+      2.75,
+      1.35,
+      1.9
+    ],
+    "fov": 38,
+    "focus": 3.5,
+    "ap": 0.4,
+    "action": "aeolipile spins on its jets; steam blooms",
+    "trans": "cut",
+    "vo": "Machines for wonder.",
+    "type": null,
+    "fact": "THE AEOLIPILE · A SHOWPIECE, NOT AN ENGINE",
+    "sfx": [
+      "steam-hiss"
+    ]
+  },
+  {
+    "t": 56,
+    "dur": 2,
+    "scene": "workshop",
+    "shot": "workshop-dark",
+    "verb": "pull-back",
+    "from": [
+      3,
+      2.4,
+      4.6
+    ],
+    "to": [
+      2.3,
+      2.15,
+      3.8
+    ],
+    "look": [
+      -1,
+      1.1,
+      0.8
+    ],
+    "fov": 44,
+    "focus": 5,
+    "ap": 0.3,
+    "action": "lamps gutter; the machines fall quiet",
+    "trans": "cut",
+    "vo": null,
+    "type": "WONDER, NOT WORK",
+    "fact": null,
+    "sfx": [
+      "lamp-flicker"
+    ]
+  },
+  {
+    "t": 58,
+    "dur": 1.8,
+    "scene": "mech",
+    "shot": "mech-full-run",
+    "verb": "push",
+    "from": [
+      5,
+      3.2,
+      6.2
+    ],
+    "to": [
+      4.6,
+      3,
+      5.5
+    ],
+    "look": [
+      0,
+      1.5,
+      0.05
+    ],
+    "fov": 36,
+    "focus": 6.4,
+    "ap": 0.3,
+    "action": "fire catches; the whole rig wakes in sequence",
+    "trans": "cut",
+    "vo": "The first robots were not built to work.",
+    "type": "THE MECHANISM · RUNNING",
+    "fact": "RECONSTRUCTION",
+    "sfx": [
+      "fire-catch",
+      "low-boom"
+    ]
+  },
+  {
+    "t": 59.8,
+    "dur": 1.7,
+    "scene": "mech",
+    "shot": "mech-pressure-close",
+    "verb": "cut-in",
+    "from": [
+      2.35,
+      2.2,
+      3.35
+    ],
+    "to": [
+      2,
+      2,
+      2.9
+    ],
+    "look": [
+      0.1,
+      1.5,
+      0
+    ],
+    "fov": 36,
+    "focus": 2.8,
+    "ap": 0.45,
+    "action": "water drops; air glow presses",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "air-rush"
+    ]
+  },
+  {
+    "t": 61.5,
+    "dur": 1.7,
+    "scene": "mech",
+    "shot": "mech-bucket-drop",
+    "verb": "cut-in",
+    "from": [
+      2.4,
+      2.2,
+      3.2
+    ],
+    "to": [
+      2.1,
+      2,
+      2.8
+    ],
+    "look": [
+      1,
+      1.55,
+      0.45
+    ],
+    "fov": 32,
+    "focus": 2.5,
+    "ap": 0.45,
+    "action": "bucket drops; ropes wind the pivots",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "rope-creak",
+      "pulley-tick"
+    ]
+  },
+  {
+    "t": 63.2,
+    "dur": 1.7,
+    "scene": "mech",
+    "shot": "mech-doors-open",
+    "verb": "cut-in",
+    "from": [
+      0.95,
+      1.65,
+      5
+    ],
+    "to": [
+      1.5,
+      1.75,
+      4.4
+    ],
+    "look": [
+      -0.05,
+      1.38,
+      0.9
+    ],
+    "fov": 42,
+    "focus": 2.8,
+    "ap": 0.45,
+    "action": "doors swing wide; firelight hits the lens",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "NO HANDS",
+    "sfx": [
+      "hinge-groan",
+      "whoosh-low"
+    ]
+  },
+  {
+    "t": 64.9,
+    "dur": 3.4,
+    "scene": "museum",
+    "shot": "museum-reveal",
+    "verb": "pull-back",
+    "from": [
+      4.8,
+      2.7,
+      6.2
+    ],
+    "to": [
+      3.25,
+      2.05,
+      4.05
+    ],
+    "look": [
+      0,
+      1.6,
+      0
+    ],
+    "fov": 35,
+    "focus": 5.1,
+    "ap": 0.3,
+    "action": "spotlight finds the brass model inside the vitrine",
+    "trans": "cut",
+    "vo": null,
+    "type": "MUSEUM RECONSTRUCTION",
+    "fact": null,
+    "sfx": [
+      "room-tone"
+    ]
+  },
+  {
+    "t": 68.3,
+    "dur": 1.8,
+    "scene": "temple",
+    "shot": "temple-hold",
+    "verb": "push",
+    "from": [
+      0,
+      1.8,
+      6.4
+    ],
+    "to": [
+      0,
+      1.8,
+      5.7
+    ],
+    "look": [
+      0,
+      2.4,
+      -7.2
+    ],
+    "fov": 36,
+    "focus": 13,
+    "ap": 0.25,
+    "action": "doors stand open; fire settles; embers climb",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "fire-soft"
+    ]
+  },
+  {
+    "t": 70.1,
+    "dur": 1.7,
+    "scene": "workshop",
+    "shot": "theatre-curtain",
+    "verb": "cut-in",
+    "from": [
+      -0.72,
+      1.75,
+      0.6
+    ],
+    "to": [
+      -0.9,
+      1.66,
+      0.85
+    ],
+    "look": [
+      -1.69,
+      1.42,
+      3.44
+    ],
+    "fov": 44,
+    "focus": 2.9,
+    "ap": 0.45,
+    "action": "painted backdrop shivers; a puppet arm falls still",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "tiny-creak"
+    ]
+  },
+  {
+    "t": 71.8,
+    "dur": 1.6,
+    "scene": "workshop",
+    "shot": "workshop-lamp",
+    "verb": "pull-back",
+    "from": [
+      0.3,
+      1.35,
+      2.3
+    ],
+    "to": [
+      0.5,
+      1.42,
+      1.9
+    ],
+    "look": [
+      1.2,
+      2.4,
+      -0.65
+    ],
+    "fov": 42,
+    "focus": 3.1,
+    "ap": 0.3,
+    "action": "lamp flame; the bench recedes into shadow",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "lamp-flicker"
+    ]
+  },
+  {
+    "t": 73.4,
+    "dur": 1.6,
+    "scene": "museum",
+    "shot": "museum-wide",
+    "verb": "crane",
+    "from": [
+      6.6,
+      3.2,
+      8.2
+    ],
+    "to": [
+      5.2,
+      2.7,
+      6.5
+    ],
+    "look": [
+      0,
+      1.5,
+      0
+    ],
+    "fov": 42,
+    "focus": 7.4,
+    "ap": 0.3,
+    "action": "dark gallery; one case lit; dust in the beam",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": "WHETHER ANY TEMPLE USED IT IS UNKNOWN",
+    "sfx": [
+      "room-tone"
+    ]
+  },
+  {
+    "t": 75,
+    "dur": 2.6,
+    "scene": "museum",
+    "shot": "museum-vitrine",
+    "verb": "push",
+    "from": [
+      4.2,
+      2.25,
+      6
+    ],
+    "to": [
+      3.15,
+      1.9,
+      4.75
+    ],
+    "look": [
+      0,
+      1.45,
+      0.15
+    ],
+    "fov": 35,
+    "focus": 3.7,
+    "ap": 0.4,
+    "action": "the model turns slowly; glass catches the spot",
+    "trans": "cut",
+    "vo": "They were built to be believed.",
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "glass-sheen"
+    ]
+  },
+  {
+    "t": 77.6,
+    "dur": 2.4,
+    "scene": "museum",
+    "shot": "museum-orbit",
+    "verb": "orbit",
+    "from": [
+      -3,
+      2.2,
+      3.8
+    ],
+    "to": [
+      -2.6,
+      2.05,
+      3.3
+    ],
+    "look": [
+      0,
+      1.6,
+      0
+    ],
+    "fov": 34,
+    "focus": 3.6,
+    "ap": 0.45,
+    "action": "reflection sweeps across the vitrine; dust drifts",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "room-tone"
+    ]
+  },
+  {
+    "t": 80,
+    "dur": 2,
+    "scene": "temple",
+    "shot": "temple-final-ember",
+    "verb": "pull-back",
+    "from": [
+      3.15,
+      3.35,
+      2
+    ],
+    "to": [
+      2.65,
+      2.95,
+      0.7
+    ],
+    "look": [
+      0,
+      2,
+      -4
+    ],
+    "fov": 36,
+    "focus": 5.6,
+    "ap": 0.35,
+    "action": "last ember fades; smoke curls",
+    "trans": "cut",
+    "vo": null,
+    "type": null,
+    "fact": null,
+    "sfx": [
+      "ember-fade"
+    ]
+  },
+  {
+    "t": 82,
+    "dur": 2,
+    "scene": "museum",
+    "shot": "title-card",
+    "verb": "push",
+    "from": [
+      7.4,
+      3.8,
+      8.9
+    ],
+    "to": [
+      3.35,
+      2.2,
+      4.35
+    ],
+    "look": [
+      0,
+      1.5,
+      0
+    ],
+    "fov": 36,
+    "focus": 6.4,
+    "ap": 0.28,
+    "action": "title over the dark gallery; dust drifts",
+    "trans": "cut",
+    "vo": null,
+    "type": "TITLE",
+    "fact": null,
+    "sfx": [
+      "chord"
+    ]
+  },
+  {
+    "t": 84,
+    "dur": 2,
+    "scene": "museum",
+    "shot": "title-card",
+    "verb": "static",
+    "from": [
+      2.75,
+      1.5,
+      3.6
+    ],
+    "to": [
+      2.45,
+      1.35,
+      3.15
+    ],
+    "look": [
+      0,
+      1.6,
+      0.05
+    ],
+    "fov": 41,
+    "focus": 3.6,
+    "ap": 0.32,
+    "action": "title holds over the vitrine label",
+    "trans": "cut",
+    "vo": null,
+    "type": "TITLE",
+    "fact": null,
+    "sfx": [
+      "chord"
+    ]
+  },
+  {
+    "t": 86,
+    "dur": 2,
+    "scene": "temple",
+    "shot": "credits",
+    "verb": "static",
+    "from": [
+      7.6,
+      4.3,
+      8.6
+    ],
+    "to": [
+      6,
+      3.8,
+      6.8
+    ],
+    "look": [
+      0,
+      3.3,
+      -7
+    ],
+    "fov": 40,
+    "focus": 11.5,
+    "ap": 0.24,
+    "action": "credits over the vitrine glow; dust drifts",
+    "trans": "cut",
+    "vo": null,
+    "type": "CREDITS",
+    "fact": null,
+    "sfx": [
+      "room-tone"
+    ]
+  },
+  {
+    "t": 88,
+    "dur": 2,
+    "scene": "temple",
+    "shot": "credits",
+    "verb": "static",
+    "from": [
+      5.2,
+      3.7,
+      7.4
+    ],
+    "to": [
+      3.4,
+      3.4,
+      6.2
+    ],
+    "look": [
+      0,
+      3.2,
+      -7
+    ],
+    "fov": 38,
+    "focus": 10,
+    "ap": 0.24,
+    "action": "credits over drifting dust",
+    "trans": "cut",
+    "vo": null,
+    "type": "CREDITS",
+    "fact": null,
+    "sfx": [
+      "room-tone"
+    ]
+  }
+]
